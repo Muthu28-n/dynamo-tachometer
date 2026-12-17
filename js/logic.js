@@ -6,9 +6,11 @@ import {
   SHADOW_DELAY_SEC,
 } from './constants.js';
 import { distance, resolveWallCollisions } from './physics.js';
+import { spawnSparks, updateParticles } from './particles.js';
 import { playCoilSound, playSpikeSound } from './sound.js';
 
 export function updateGame(state, dt) {
+  updateParticles(state.particles, dt);
   if (state.flashTimer > 0) {
     state.flashTimer = Math.max(0, state.flashTimer - dt);
   }
@@ -88,6 +90,7 @@ export function updateGame(state, dt) {
       state.score += 150;
       state.flashText = 'Coil Activated! +150';
       state.flashTimer = 1.1;
+      spawnSparks(state.particles, coil.x, coil.y, '#58d68d', 14);
       playCoilSound();
     }
   }
