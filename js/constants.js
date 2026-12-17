@@ -36,7 +36,7 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: false,
     spikeInterval: 0,
     spikeAmount: 0,
-    timeLimit: 45,
+    timeLimit: 120,
   },
   2: {
     name: 'Level 2: Split-Lane Pit',
@@ -46,7 +46,7 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: true,
     spikeInterval: 0,
     spikeAmount: 0,
-    timeLimit: 55,
+    timeLimit: 120,
   },
   3: {
     name: 'Level 3: Torque Spike Alley',
@@ -56,7 +56,7 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: true,
     spikeInterval: 5.5,
     spikeAmount: 24,
-    timeLimit: 60,
+    timeLimit: 120,
   },
   4: {
     name: 'Level 4: Crossflow Shafts',
@@ -66,7 +66,7 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: true,
     spikeInterval: 4.5,
     spikeAmount: 28,
-    timeLimit: 60,
+    timeLimit: 120,
   },
   5: {
     name: 'Level 5: Twin-Dynamo Core',
@@ -76,7 +76,7 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: true,
     spikeInterval: 4.0,
     spikeAmount: 30,
-    timeLimit: 65,
+    timeLimit: 120,
   },
   6: {
     name: 'Level 6: Maelstrom Generator',
@@ -86,6 +86,6 @@ export const LEVEL_CONFIGS = {
     shadowEnabled: true,
     spikeInterval: 3.4,
     spikeAmount: 34,
-    timeLimit: 70,
+    timeLimit: 120,
   },
 };
