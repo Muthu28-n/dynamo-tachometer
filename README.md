@@ -14,3 +14,11 @@ A 2D HTML5 Canvas govern-driven adventure game set in hydroelectric turbine pits
 - `Space` (hold): Govern / Brake flywheel RPM
 - `R`: Instant Restart
 - `H` or `Esc`: How to Play
+
+## Levels (1–6)
+1. **Calm Turbine Pit** — Starter stage
+2. **Split-Lane Pit** — Dual-target + 3s Trailing Shadow
+3. **Torque Spike Alley** — Backspin Torque Spikes
+4. **Crossflow Shafts** — Tighter pit lanes
+5. **Twin-Dynamo Core** — 3 Target Coils
+6. **Maelstrom Generator** — Final high-speed challenge
