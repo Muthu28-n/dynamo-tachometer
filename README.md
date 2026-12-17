@@ -28,3 +28,5 @@ A 2D HTML5 Canvas govern-driven adventure game set in hydroelectric turbine pits
 - Verified 60fps requestAnimationFrame loop.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
