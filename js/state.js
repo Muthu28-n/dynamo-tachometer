@@ -33,6 +33,7 @@ export function createGameState(level = 1, carryScore = 0) {
     coils: layout.coils,
     exit: layout.exit,
     walls: layout.walls,
+    particles: [],
     failReason: '',
     flashText: '',
     flashTimer: 0,
