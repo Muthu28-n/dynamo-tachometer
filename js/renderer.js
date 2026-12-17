@@ -76,10 +76,13 @@ function drawPitBackground(ctx, flywheelAngle) {
   ctx.save();
   ctx.translate(CANVAS_WIDTH / 2, CANVAS_HEIGHT / 2 + 20);
   ctx.rotate(flywheelAngle);
-  ctx.strokeStyle = 'rgba(245, 176, 65, 0.08)';
+  ctx.strokeStyle = 'rgba(245, 176, 65, 0.14)';
   ctx.lineWidth = 6;
   ctx.beginPath();
   ctx.arc(0, 0, 140, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(0, 0, 95, 0, Math.PI * 2);
   ctx.stroke();
   for (let i = 0; i < 6; i++) {
     const a = (i * Math.PI) / 3;
