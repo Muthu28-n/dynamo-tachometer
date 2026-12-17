@@ -15,3 +15,5 @@
 - Modularized state & rendering pass #5.
 
 - Modularized state & rendering pass #11.
+
+- Modularized state & rendering pass #17.
