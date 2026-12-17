@@ -13,6 +13,7 @@ export function renderGame(ctx, state) {
   drawExitGate(ctx, state.exit, state.coils.every((c) => c.activated));
   drawShadow(ctx, state.shadow, state.pathHistory);
   drawPlayer(ctx, state.player);
+  drawParticles(ctx, state.particles);
   drawHUD(ctx, state);
 
   if (state.showHelp) {
@@ -185,6 +186,18 @@ function drawPlayer(ctx, player) {
   ctx.fill();
   ctx.stroke();
   ctx.restore();
+}
+
+function drawParticles(ctx, particles) {
+  for (const p of particles) {
+    ctx.save();
+    ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
 }
 
 function drawHUD(ctx, state) {
