@@ -14,6 +14,13 @@ export function renderGame(ctx, state) {
   drawShadow(ctx, state.shadow, state.pathHistory);
   drawPlayer(ctx, state.player);
   drawParticles(ctx, state.particles);
+  if (state.rpm >= 80 && state.status === 'playing') {
+    ctx.save();
+    ctx.strokeStyle = 'rgba(255, 77, 109, 0.55)';
+    ctx.lineWidth = 10;
+    ctx.strokeRect(5, 5, CANVAS_WIDTH - 10, CANVAS_HEIGHT - 10);
+    ctx.restore();
+  }
   drawHUD(ctx, state);
 
   if (state.showHelp) {
