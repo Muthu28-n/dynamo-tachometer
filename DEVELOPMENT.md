@@ -11,3 +11,5 @@
 - `js/input.js`: Keyboard + mouse movement and governing controls.
 - `js/sound.js`: Web Audio API feedback for coils and torque spikes.
 - `js/main.js`: `requestAnimationFrame` loop and UI wiring.
+
+- Modularized state & rendering pass #5.
