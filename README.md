@@ -24,3 +24,5 @@ A 2D HTML5 Canvas govern-driven adventure game set in hydroelectric turbine pits
 6. **Maelstrom Generator** — Final high-speed challenge
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
