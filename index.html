@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1394: Dynamo Tachometer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="top-bar">
+      <div class="brand">
+        <span class="badge">G1394</span>
+        <h1>Dynamo Tachometer</h1>
+      </div>
+      <div class="quick-actions">
+        <select id="level-select" aria-label="Select Level">
+          <option value="1">Level 1: Calm Turbine Pit</option>
+          <option value="2">Level 2: Split-Lane Pit</option>
+          <option value="3">Level 3: Torque Spike Alley</option>
+          <option value="4">Level 4: Crossflow Shafts</option>
+          <option value="5">Level 5: Twin-Dynamo Core</option>
+          <option value="6">Level 6: Maelstrom Generator</option>
+        </select>
+        <button id="btn-help" type="button">How to Play</button>
+        <button id="btn-restart" type="button">Restart (R)</button>
+      </div>
+    </header>
+
+    <main id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+    </main>
+
+    <footer id="controls-bar">
+      <span><strong>Move:</strong> <code>WASD</code> / <code>Arrows</code> or Click/Drag</span>
+      <span><strong>Govern Flywheel:</strong> Hold <code>Space</code> (or Right-Click)</span>
+      <span><strong>Goal:</strong> Activate Coils &rarr; Reach Exit</span>
+      <span><strong>Restart:</strong> <code>R</code></span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
